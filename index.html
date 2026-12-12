@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural da turma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Mural da turma</h1>
+        <button id="tema" type="button">Ativar tema escuro</button>
+        <form id="formulario">
+            <label for="nome">Seu nome</label>
+            <input id="nome" required>
+
+            <label for="texto">Comentário</label>
+            <textarea id="texto" row="3" required></textarea>
+
+            <button type="submit">Publicar</button>
+        </form>
+        <ul id="mural"></ul>
+    </main>
+    
+</body>
+<script src="script.js"></script>
+</html>
